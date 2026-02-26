@@ -1,0 +1,4 @@
+interface:
+  display_name: "B站学术讲座学习笔记"
+  short_description: "学术讲座字幕→逐字稿→学习笔记→行动计划"
+  default_prompt: "请帮我看这个B站学术讲座，生成学习笔记和行动计划。"
